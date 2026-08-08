@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Sajad Ahmad Tak — Specialist Neurologist, Bahrain Specialist Hospital</title>
+<meta name="description" content="Dr. Sajad Ahmad Tak, Specialist Neurologist at Bahrain Specialist Hospital Neuroscience Center, Manama. Stroke, epilepsy, movement disorders, headache and neurodegenerative care.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F1E33;
+    --ink-soft:#33465F;
+    --paper:#F2F5F4;
+    --paper-raised:#FFFFFF;
+    --teal:#356A63;
+    --teal-deep:#22453F;
+    --line:#D6DEDB;
+    --gold:#A9812F;
+    --radius:2px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Source Serif 4', serif;
+    font-weight:600;
+    margin:0;
+    color:var(--ink);
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--teal-deep);
+  }
+  a{color:inherit;}
+  .wrap{
+    max-width:960px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+  @media (max-width:600px){ .wrap{ padding:0 20px; } }
+
+  /* ---------- Header / nav ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(242,245,244,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 0;
+  }
+  .nav-name{
+    font-family:'Source Serif 4', serif;
+    font-weight:600;
+    font-size:1rem;
+    letter-spacing:0.01em;
+  }
+  .nav-links{
+    display:flex; gap:28px;
+    font-size:0.82rem;
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:0.02em;
+  }
+  .nav-links a{ text-decoration:none; color:var(--ink-soft); }
+  .nav-links a:hover{ color:var(--teal-deep); }
+  .nav-links a:focus-visible, a:focus-visible{ outline:2px solid var(--teal); outline-offset:3px; }
+  @media (max-width:640px){ .nav-links{ display:none; } }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    padding:76px 0 64px;
+    overflow:hidden;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-trace{
+    position:absolute;
+    left:0; right:0; bottom:0;
+    height:120px;
+    pointer-events:none;
+    opacity:0.5;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr auto 0.9fr;
+    gap:40px;
+    align-items:end;
+  }
+  @media (max-width:760px){ .hero-grid{ grid-template-columns:1fr; } }
+  .hero-portrait{
+    width:168px;
+    justify-self:center;
+  }
+  .hero-portrait img{
+    display:block;
+    width:168px;
+    height:168px;
+    object-fit:cover;
+    border-radius:50%;
+    border:2px solid var(--teal-deep);
+    box-shadow:0 1px 0 var(--paper), 0 0 0 6px var(--paper), 0 0 0 7px var(--line);
+  }
+  @media (max-width:760px){
+    .hero-portrait{ order:-1; width:132px; margin-bottom:6px; }
+    .hero-portrait img{ width:132px; height:132px; }
+  }
+  .hero h1{
+    font-size:clamp(2.1rem, 4.6vw, 3.4rem);
+    line-height:1.06;
+    letter-spacing:-0.01em;
+  }
+  .hero .role{
+    margin-top:14px;
+    font-size:1.08rem;
+    color:var(--teal-deep);
+    font-family:'Source Serif 4', serif;
+    font-style:italic;
+  }
+  .hero .creds{
+    margin-top:18px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.86rem;
+    color:var(--ink-soft);
+    letter-spacing:0.01em;
+  }
+  .hero-side{
+    border-left:1px solid var(--line);
+    padding-left:28px;
+  }
+  @media (max-width:760px){ .hero-side{ border-left:none; border-top:1px solid var(--line); padding-left:0; padding-top:22px; } }
+  .hero-side p{
+    font-size:0.95rem;
+    line-height:1.6;
+    color:var(--ink-soft);
+    margin:0 0 16px;
+  }
+  .hero-cta{
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--teal-deep);
+    color:#F2F5F4;
+    text-decoration:none;
+    padding:11px 18px;
+    font-size:0.85rem;
+    font-family:'IBM Plex Mono', monospace;
+    letter-spacing:0.03em;
+    border-radius:var(--radius);
+  }
+  .hero-cta:hover{ background:var(--teal); }
+
+  /* ---------- Section scaffolding ---------- */
+  section{ padding:60px 0; border-bottom:1px solid var(--line); }
+  section:last-of-type{ border-bottom:none; }
+  .section-head{
+    display:flex; align-items:baseline; gap:16px;
+    margin-bottom:32px;
+  }
+  .section-head h2{ font-size:1.5rem; }
+  .section-head .eyebrow{ white-space:nowrap; }
+  .rule{
+    flex:1; height:1px; background:var(--line);
+  }
+
+  /* ---------- About ---------- */
+  .about-body{
+    display:grid;
+    grid-template-columns:120px 1fr;
+    gap:32px;
+  }
+  @media (max-width:600px){ .about-body{ grid-template-columns:1fr; } }
+  .about-body p{ line-height:1.75; font-size:1rem; color:var(--ink-soft); margin:0 0 16px; }
+  .about-body p:last-child{ margin-bottom:0; }
+  .pull{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    color:var(--ink);
+    line-height:1.6;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+
+  /* ---------- Qualifications ladder ---------- */
+  .ladder{
+    list-style:none; margin:0; padding:0;
+    border-top:1px solid var(--line);
+  }
+  .ladder li{
+    display:grid;
+    grid-template-columns:64px 1fr;
+    gap:24px;
+    padding:20px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .ladder .step{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    color:var(--gold);
+    padding-top:2px;
+  }
+  .ladder h3{ font-size:1.02rem; font-weight:600; }
+  .ladder p{ margin:6px 0 0; font-size:0.92rem; color:var(--ink-soft); line-height:1.6; }
+  .memberships{
+    margin-top:26px;
+    padding-top:20px;
+    border-top:1px dashed var(--line);
+    font-size:0.88rem;
+    color:var(--ink-soft);
+  }
+  .memberships strong{ color:var(--ink); font-weight:600; }
+
+  /* ---------- Expertise grid ---------- */
+  .expertise-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  @media (max-width:640px){ .expertise-grid{ grid-template-columns:1fr; } }
+  .expertise-card{
+    background:var(--paper-raised);
+    padding:26px 24px;
+  }
+  .expertise-card h3{
+    font-size:1rem;
+    font-weight:600;
+    margin-bottom:8px;
+  }
+  .expertise-card p{
+    font-size:0.9rem;
+    color:var(--ink-soft);
+    line-height:1.6;
+    margin:0;
+  }
+
+  /* ---------- Access strip ---------- */
+  .access{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+  @media (max-width:600px){ .access{ grid-template-columns:1fr; gap:28px; } }
+  .access h3{
+    font-size:0.78rem;
+    font-family:'IBM Plex Mono', monospace;
+    text-transform:uppercase;
+    letter-spacing:0.08em;
+    color:var(--teal-deep);
+    margin-bottom:10px;
+    font-weight:500;
+  }
+  .lang-row{
+    display:flex; flex-wrap:wrap; gap:8px;
+  }
+  .lang-pill{
+    border:1px solid var(--line);
+    padding:5px 12px;
+    font-size:0.82rem;
+    border-radius:20px;
+    color:var(--ink-soft);
+  }
+  .access p{ font-size:0.92rem; color:var(--ink-soft); line-height:1.6; margin:0; }
+
+  /* ---------- Location / contact ---------- */
+  .location-card{
+    background:var(--ink);
+    color:#EDEFEE;
+    padding:36px;
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:24px;
+    align-items:start;
+  }
+  @media (max-width:640px){ .location-card{ grid-template-columns:1fr; } }
+  .location-card .eyebrow{ color:#8FB3AC; }
+  .location-card h3{ color:#fff; font-size:1.2rem; margin:10px 0 14px; }
+  .location-card address{ font-style:normal; color:#C4CCC9; font-size:0.92rem; line-height:1.7; }
+  .location-card .note{
+    margin-top:14px; font-size:0.82rem; color:#8FB3AC;
+    font-family:'IBM Plex Mono', monospace;
+  }
+  .call-btn{
+    display:inline-flex; align-items:center; gap:8px;
+    background:#EDEFEE; color:var(--ink);
+    text-decoration:none;
+    padding:12px 20px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.86rem;
+    white-space:nowrap;
+    border-radius:var(--radius);
+  }
+  .call-btn:hover{ background:#fff; }
+
+  /* ---------- Past affiliations timeline ---------- */
+  .timeline{
+    list-style:none; margin:0; padding:0;
+    border-left:2px solid var(--line);
+  }
+  .timeline li{
+    position:relative;
+    padding:0 0 26px 28px;
+  }
+  .timeline li:last-child{ padding-bottom:0; }
+  .timeline li::before{
+    content:'';
+    position:absolute;
+    left:-6px; top:4px;
+    width:10px; height:10px;
+    background:var(--paper);
+    border:2px solid var(--teal);
+    border-radius:50%;
+  }
+  .timeline h3{ font-size:0.98rem; font-weight:600; }
+  .timeline p{ margin:4px 0 0; font-size:0.88rem; color:var(--ink-soft); }
+
+  footer{
+    padding:30px 0 50px;
+    font-size:0.78rem;
+    color:var(--ink-soft);
+    font-family:'IBM Plex Mono', monospace;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="nav-name">Dr. Sajad Ahmad Tak</div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#qualifications">Qualifications</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#location">Location</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Specialist Neurologist · BSH Neuroscience Center</div>
+      <h1>Dr. Sajad<br>Ahmad Tak</h1>
+      <div class="role">Consultant Neuro‑Physician — Brain, Spine &amp; Nerve Care</div>
+      <div class="creds">MBBS · MD (General Medicine) · DrNB (Neurology) · MRCP (SCE) Neurology, UK</div>
+    </div>
+    <div class="hero-portrait">
+      <img src="dr-sajad-tak.jpg" alt="Dr. Sajad Ahmad Tak, Specialist Neurologist">
+    </div>
+    <div class="hero-side">
+      <p>Full‑time Specialist Neurologist at Bahrain Specialist Hospital, Juffair, Manama — serving local and international patients with diagnostic precision and evidence‑based care.</p>
+      <a class="hero-cta" href="tel:+97317812222">Appointment Desk — +973 1781 2222</a>
+    </div>
+  </div>
+  <svg class="hero-trace" viewBox="0 0 960 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,80 L120,80 L140,30 L165,110 L190,80 L340,80 L360,50 L385,95 L410,80 L960,80"
+          fill="none" stroke="#356A63" stroke-width="1.5"/>
+  </svg>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>About</h2>
+      <div class="rule"></div>
+      <div class="eyebrow">Profile</div>
+    </div>
+    <div class="about-body">
+      <div class="pull">10+ years<br>tertiary&nbsp;neuro<br>care</div>
+      <div>
+        <p>Dr. Sajad Ahmad Tak is a highly accomplished Consultant Neuro‑Physician and Specialist Neurologist with over a decade of intensive clinical and tertiary healthcare experience. He is known for diagnostic precision and evidence‑based patient care, specializing in the management of complex, acute, and chronic neurological conditions.</p>
+        <p>After building a reputation across premier super‑speciality medical institutions in India, Dr. Tak transitioned his clinical practice to the Kingdom of Bahrain. He currently serves as a full‑time Specialist Neurologist at the state‑of‑the‑art Bahrain Specialist Hospital (BSH) in Juffair, Manama, where he cares for a diverse local and international patient base.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="qualifications">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Academic Profile &amp; Qualifications</h2>
+      <div class="rule"></div>
+      <div class="eyebrow">Training path</div>
+    </div>
+    <ol class="ladder">
+      <li>
+        <span class="step">01</span>
+        <div>
+          <h3>MBBS</h3>
+          <p>Bachelor of Medicine, Bachelor of Surgery.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step">02</span>
+        <div>
+          <h3>MD — General Medicine</h3>
+          <p>Master's degree in Internal Medicine, providing a foundational understanding of systemic medical conditions.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step">03</span>
+        <div>
+          <h3>DrNB — Neurology</h3>
+          <p>Doctorate of National Board, a super‑speciality degree awarded by the National Board of Examinations, India.</p>
+        </div>
+      </li>
+      <li>
+        <span class="step">04</span>
+        <div>
+          <h3>MRCP (SCE) Neurology, UK</h3>
+          <p>Specialty Certificate Examination in Neurology from the Federation of Royal Colleges of Physicians of the United Kingdom.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="memberships">
+      <strong>Professional memberships:</strong> American Academy of Neurology (AAN) · Indian Academy of Neurology (IAN)
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Clinical Expertise</h2>
+      <div class="rule"></div>
+      <div class="eyebrow">Adult neurology</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="expertise-grid">
+      <div class="expertise-card">
+        <h3>Stroke &amp; Cerebrovascular Disease</h3>
+        <p>Immediate stroke recognition, acute management, cerebral angiography, and long‑term neuro‑rehabilitation protocols.</p>
+      </div>
+      <div class="expertise-card">
+        <h3>Epilepsy &amp; Seizure Management</h3>
+        <p>Personalized treatment algorithms for refractory seizures and ongoing epilepsy tracking.</p>
+      </div>
+      <div class="expertise-card">
+        <h3>Movement Disorders</h3>
+        <p>Management strategies for Parkinson's disease, essential tremors, and dystonia.</p>
+      </div>
+      <div class="expertise-card">
+        <h3>Chronic Headache &amp; Migraine</h3>
+        <p>Targeted neurological interventions and therapeutic blocks for complex headache disorders.</p>
+      </div>
+      <div class="expertise-card">
+        <h3>Neurodegenerative Care</h3>
+        <p>Early‑stage identification, cognitive tracking, and therapeutic support for dementia and Alzheimer's disease.</p>
+      </div>
+      <div class="expertise-card">
+        <h3>Neuromuscular &amp; Spinal Conditions</h3>
+        <p>Care for peripheral neuropathies, vertigo, equilibrium and balance concerns, and spinal cord disorders.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="access">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Patient Accessibility</h2>
+      <div class="rule"></div>
+      <div class="eyebrow">Languages &amp; patients</div>
+    </div>
+    <div class="access">
+      <div>
+        <h3>Languages Spoken</h3>
+        <div class="lang-row">
+          <span class="lang-pill">English</span>
+          <span class="lang-pill">Hindi</span>
+          <span class="lang-pill">Urdu</span>
+          <span class="lang-pill">Kashmiri</span>
+          <span class="lang-pill">Arabic (basic, clinical)</span>
+        </div>
+      </div>
+      <div>
+        <h3>Patient Demographic</h3>
+        <p>Treats adult patients across all general and complex neurological subsets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Current Practice &amp; Contact</h2>
+      <div class="rule"></div>
+      <div class="eyebrow">Manama, Bahrain</div>
+    </div>
+    <div class="location-card">
+      <div>
+        <div class="eyebrow">Bahrain Specialist Hospital — Neuroscience Center</div>
+        <h3>Building 2743, Road 2442, Block 324<br>Juffair, Manama, Kingdom of Bahrain</h3>
+        <address>
+          Dr. Tak is currently accessible exclusively through his practice in Manama, Bahrain.
+        </address>
+        <div class="note">All prior clinical schedules in India (New Delhi &amp; Bihar) are closed.</div>
+      </div>
+      <a class="call-btn" href="tel:+97317812222">Call +973 1781 2222</a>
+    </div>
+  </div>
+</section>
+
+<section id="history">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Past Affiliations</h2>
+      <div class="rule"></div>
+      <div class="eyebrow">Historical record</div>
+    </div>
+    <ul class="timeline">
+      <li>
+        <h3>Visiting Consultant, Neurology</h3>
+        <p>Alshifa Multi Speciality Hospital, Okhla, New Delhi, India</p>
+      </li>
+      <li>
+        <h3>Consultant Neurologist</h3>
+        <p>Cribs Hospital, Shaheen Bagh, New Delhi, India</p>
+      </li>
+      <li>
+        <h3>Senior Residency &amp; Specialist Training</h3>
+        <p>Super Speciality Hospital, Government Medical College (GMC), Srinagar, Jammu &amp; Kashmir</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Dr. Sajad Ahmad Tak · Specialist Neurologist · Bahrain Specialist Hospital, Juffair, Manama
+  </div>
+</footer>
+
+</body>
+</html>
